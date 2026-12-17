@@ -1,6 +1,6 @@
 {
 	"name": "lesterchan/wp-serverinfo",
-	"description": "Display your host's PHP, MYSQL, memcached & Redis information on your WordPress dashboard.",
+	"description": "Display your host's PHP, MySQL, Memcached & Redis information on your WordPress dashboard.",
 	"type": "wordpress-plugin",
 	"homepage": "https://wordpress.org/plugins/wp-serverinfo/",
 	"license": "GPL-2.0-or-later",

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WP-ServerInfo
  * Plugin URI: https://lesterchan.net/portfolio/programming/php/
- * Description: Display your host's PHP, MYSQL, memcached & Redis information on your WordPress dashboard.
+ * Description: Display your host's PHP, MySQL, Memcached & Redis information on your WordPress dashboard.
  * Version: 3.0.0
  * Requires at least: 6.8
  * Requires PHP: 8.2

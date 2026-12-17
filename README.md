@@ -9,7 +9,7 @@ Requires PHP: 8.2
 License: GPLv2 or later  
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Display your host's PHP, MYSQL, memcached & Redis information on your WordPress dashboard.
+Display your host's PHP, MySQL, Memcached & Redis information on your WordPress dashboard.
 
 ## Description
 WP-ServerInfo reports what your host is actually giving you: the operating system and web server, the PHP version and every one of its limits, the MySQL version and its variables, and the statistics of your memcached and Redis servers if you run them.
